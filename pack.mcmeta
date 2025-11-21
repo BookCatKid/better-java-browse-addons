@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "pack_format": 69,
+    "description": "Better Java Pause: Marketplace Edition"
+  },
+  "language": {
+    "en_ba": {
+      "name": "Browse Add-ons!",
+      "region": "Corporate Hell",
+      "bidirectional": false
+    }
+  }
+}
